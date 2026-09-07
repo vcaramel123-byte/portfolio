@@ -1,0 +1,86 @@
+.card {
+  position: relative;
+  display: flex;
+  place-content: center;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 10px 5px 2px rgb(198, 203, 231);
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  width: 450px;
+  background-image: linear-gradient(180deg, rgb(217, 241, 0), rgb(255, 48, 255), rgb(231, 181, 231));
+  height: 130%;
+  animation: rotBGimg 3s linear infinite;
+  transition: all 0.2s linear;
+}
+
+@keyframes rotBGimg {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  background: radial-gradient(rgba(1, 39, 255, 0.603), rgb(246, 248, 236), rgb(255, 255, 255));
+  inset: 10px;
+  border-radius: 15px;
+}   
+
+.cahaya-1{
+    left: 0;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 50px white ;
+    background-color: rgb(7, 221, 236);
+    filter: blur(100);
+}
+
+.cahaya-2{
+    bottom: 0;
+    right: 0;  
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 50px white ;
+    background-color: rgba(7, 236, 141, 0.63);
+    filter: blur(100);
+}
+
+@media(max-width:750px){
+  .cahaya-1{
+     left: 0;
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 50px white ;
+    background-color: rgb(7, 221, 236);
+    filter: blur(100);
+  }
+
+  .cahaya-2{
+      bottom: 0;
+    right: 0;  
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 50px white ;
+    background-color: rgb(7, 236, 141);
+    filter: blur(100);
+  }
+}

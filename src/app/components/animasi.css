@@ -1,0 +1,38 @@
+.cards {
+  position: relative;
+  display: flex;
+  place-content: center;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 3px 3px 2px rgb(198, 203, 231);
+}
+
+.cards::before {
+  content: '';
+  position: absolute;
+  width: 450px;
+  background-image: linear-gradient(180deg, rgba(25, 0, 46, 0.849), rgb(134, 205, 233), rgba(247, 237, 247, 0.938));
+  height: 130%;
+  animation: rotBGimg 3s linear infinite;
+  transition: all 0.2s linear;
+}
+
+@keyframes rotBGimg {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.cards::after {
+  content: '';
+  position: absolute;
+  background: radial-gradient(rgba(1, 39, 255, 0.603), rgb(246, 248, 236), rgb(255, 255, 255));
+  inset: 7px;
+  border-radius: 15px;
+}   
