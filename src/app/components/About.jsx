@@ -67,17 +67,18 @@ const About = () => {
         <div className="text-left w-70 mt-3">
             <h3 className="text-2xl font-extrabold text-yellow-500 mb-2">Deskripsi Singkat</h3>
             <p>
-              Saya seorang Web Developer yang berfokus membangun aplikasi web yang cepat, responsif, 
-              dan mudah digunakan. Dengan latar belakang di pengembangan frontend maupun backend, 
-              saya senang mengubah ide-ide kompleks menjadi solusi digital yang bersih dan efisien.
+              Kami adalah platform web intermediary yang menghubungkan penyedia layanan dan pengguna 
+              dalam satu ekosistem terpusat. Dengan alur kerja yang terstruktur dan transparan, 
+              setiap proses koordinasi dan transaksi dirancang agar lebih cepat, rapi, dan terpercaya.
             </p>
         </div>
 
         <div className="text-right w-70 mt-3 md:ms-0 ms-10">
             <h3 className="text-2xl font-extrabold text-yellow-400 mb-2">Main Poin</h3>
             <p>
-              Pengembang web dengan keahlian dalam merancang antarmuka pengguna (UI) modern dan arsitektur backend yang stabil. 
-              Berfokus pada performa tinggi, aksesibilitas, dan pengalaman pengguna (user experience) terbaik.
+              Mempertemukan dua sisi kebutuhan secara efisien, menjaga keamanan proses perantara, 
+              serta memudahkan pemantauan status layanan dari awal hingga selesai dengan 
+              antarmuka yang jelas dan mudah diakses.
             </p>
         </div>
       </div>

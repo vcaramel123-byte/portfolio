@@ -44,28 +44,28 @@ const Projek = () => {
   const proyek = [
     {
       id:1,
-      title:"Web Kelas",
+      title:"Rekening Bersama (Escrow)",
       src:"/../project/kelas.gif"
     },
     {
       id:2,
-      title:"Sistem Oprasiona.l Lab",
+      title:"Direktori Mitra Terverifikasi",
       src:"/../project/sekolah.gif"
     },
     {
       id:3,
-      title:"Web Desa",
+      title:"Pelacakan Status Transaksi",
       src:"/../project/desa.gif"
     },
     {
       id:4,
-      title:"Aplikasi Kasir",
+      title:"Mediasi & Resolusi Sengketa",
       src:"/../project/kasir.gif"
     }
   ]
   return (
     <div className=" bg-black h-auto text-white w-full flex flex-col justify-center mx-auto" id="projek" ref={projectRef}>
-      <h1 className="judul text-white text-4xl md:text-8xl font-extrabold tracking-widest text-center mb-2">Projek</h1>
+      <h1 className="judul text-white text-4xl md:text-8xl font-extrabold tracking-widest text-center mb-2">Alur &amp; Fitur</h1>
       <div className="projek container md:mx-auto grid grid-cols-1 text-white md:grid-cols-2 gap-10 justify-center mt-3 items-center w-full p-3 ms-0 md:ms-15">
       {proyek.map((content)=>(
      <div className="cards h-[350px] md:h-[450px] w-110 text-white ms-0 md:ms-5" key={content.id}>

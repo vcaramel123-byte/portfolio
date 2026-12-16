@@ -49,30 +49,32 @@ const Footer = () => {
 
       <div className="z-10 my-auto flex w-full max-w-7xl flex-col justify-between gap-10 md:flex-row">
         <div className="flex flex-col gap-3 text-white">
-          <h2 className="text-2xl font-bold text-emerald-400">Biodata</h2>
-          <span className="text-lg">Nama: <strong className="text-white">INDRA</strong></span>
-          <span className="text-lg">Umur: <strong className="text-white">18</strong></span>
-          <span className="text-lg">Hobi: <strong className="text-white">Futsal</strong></span>
-          <span className="text-lg">Tech Stack: <strong className="text-white">HTML, CSS, JavaScript, PHP</strong></span>
+          <h2 className="text-2xl font-bold text-emerald-400">Informasi Platform</h2>
+          <span className="text-lg">Nama: <strong className="text-white">INTERMEDIARY HUB</strong></span>
+          <span className="text-lg">Layanan: <strong className="text-white">Escrow &amp; Perantara Jasa</strong></span>
+          <span className="text-lg">Operasional: <strong className="text-white">Senin - Minggu</strong></span>
+          <span className="text-lg">Perlindungan: <strong className="text-white">Verifikasi Mitra &amp; Mediasi</strong></span>
         </div>
 
         <div className="flex flex-col gap-3 text-white">
-          <h2 className="text-2xl font-bold text-emerald-400">Socials</h2>
-          <a href="#" className="hover:underline text-gray-300 hover:text-white">GitHub</a>
-          <a href="#" className="hover:underline text-gray-300 hover:text-white">Instagram</a>
+          <h2 className="text-2xl font-bold text-emerald-400">Tautan</h2>
+          <a href="#layanan" className="hover:underline text-gray-300 hover:text-white">Layanan</a>
+          <a href="#cara-kerja" className="hover:underline text-gray-300 hover:text-white">Cara Kerja</a>
+          <a href="#biaya" className="hover:underline text-gray-300 hover:text-white">Biaya</a>
+          <a href="#keamanan" className="hover:underline text-gray-300 hover:text-white">Keamanan</a>
         </div>
 
       <Terminal className="text-white">
-        <TypingAnimation>Kontak</TypingAnimation>
-        <AnimatedSpan>✔ Email: indraramadani411@gmail.com</AnimatedSpan>
-        <AnimatedSpan>✔ No: 081-123-456-789</AnimatedSpan>
-        <TypingAnimation>Happy Coding :) </TypingAnimation>
+        <TypingAnimation>Pusat Bantuan</TypingAnimation>
+        <AnimatedSpan>✔ Email: support@intermediaryhub.id</AnimatedSpan>
+        <AnimatedSpan>✔ CS: 081-123-456-789</AnimatedSpan>
+        <TypingAnimation>Transaksi Aman Bersama Kami :)</TypingAnimation>
       </Terminal>
       </div>
 
 
       <div className="z-10 w-full max-w-7xl border-t border-zinc-800 pt-6 text-center text-sm text-zinc-500">
-        © {new Date().getFullYear()} Indra. All rights reserved.
+        © {new Date().getFullYear()} Intermediary Hub. All rights reserved.
       </div>
     </footer>
     </div>

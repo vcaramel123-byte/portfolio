@@ -14,90 +14,90 @@ if (typeof  window !== "undefined"){
 const reviews = [
   {
     id:1,
-    name: "HTML",
-    username: "HyperText Markup Language",
-    body: "Kerangka Web",
+    name: "Rekening Bersama",
+    username: "Escrow System",
+    body: "Dana ditahan aman hingga pesanan selesai",
     img: "/../assets/html.svg",
   },
   {
     id:2,
-    name: "CSS",
-    username: "Cascading Style Sheet",
-    body: "Styling Web",
+    name: "Verifikasi Mitra",
+    username: "KYC & Kurasi",
+    body: "Penyedia jasa terverifikasi & terpercaya",
     img: "/../assets/css.svg",
   },
   {
     id:3,
-    name: "Java Script",
-    username: "Java Script",
-    body: "Intraktif Web",
+    name: "Negosiasi Langsung",
+    username: "Ruang Diskusi",
+    body: "Koordinasi transparan antara pembeli & mitra",
     img: "/../assets/js.svg",
   },
   {
     id:4,
-    name: "PHP",
-    username: "Zombi Internet",
-    body: "Personal Home Page",
+    name: "Lacak Transaksi",
+    username: "Real-Time Status",
+    body: "Pantau progres dari pembayaran hingga serah terima",
     img: "/../assets/php.svg",
   },
   {
     id:5,
-    name: "Next.js",
-    username: "Fremwork Js",
-    body: "SEO, SSR, Modern Fremwork",
+    name: "Resolusi Sengketa",
+    username: "Mediasi Adil",
+    body: "Bantuan penengah jika terjadi kendala transaksi",
     img: "/../assets/next.svg",
   },
   {
     id:6,
-    name: "Laravel",
-    username: "Fremwork PHP",
-    body: "Fremwork Fullstack Si Zombi",
+    name: "Biaya Transparan",
+    username: "Tanpa Biaya Tersembunyi",
+    body: "Rincian komisi & biaya admin jelas di awal",
     img: "/../assets/laravel.svg"
   },
   {
     id:7,
-    name: "React",
-    username: "Fremwork Js",
-    body: "Fremwork Paling Populer Java Script",
+    name: "Multi Kategori",
+    username: "Jasa & Produk",
+    body: "Menghubungkan beragam kebutuhan dalam satu platform",
     img: "/../assets/react.svg"
   },
   {
     id:8,
-    name: "MYSQL",
-    username: "MYSQL",
-    body: "Database SQL",
+    name: "Pencairan Cepat",
+    username: "Instant Payout",
+    body: "Dana langsung diteruskan setelah konfirmasi selesai",
     img: "/../assets/mysql.svg"
   },
   {
     id:9,
-    name: "Wordpress",
-    username: "Wp",
-    body: "CMS Web Builder",
+    name: "Sistem Ulasan",
+    username: "Rating Terverifikasi",
+    body: "Penilaian asli dari transaksi yang benar-benar terjadi",
     img: "/../assets/wordpress.svg"
   },
   {
     id:10,
-    name: "Figma",
-    username: "Figma",
-    body: "UI Web Builder",
+    name: "Kontrak Digital",
+    username: "Kesepakatan Jelas",
+    body: "Detail ruang lingkup kerja tercatat rapi",
     img: "/assets/figma.svg"
   },
   {
     id:11,
-    name: "Ms Office",
-    username: "Office",
-    body: "Alat Kerja",
+    name: "Dukungan 24/7",
+    username: "Layanan Bantuan",
+    body: "Tim siap membantu kelancaran setiap transaksi",
     img: "/../assets/office.svg"
   },
   {
     id:12,
-    name: "Multitalent",
-    username: "Apapun yang anda butuhkan",
-    body: "Programer, Designer, Konslutan, DSB",
+    name: "Ekosistem Terpadu",
+    username: "Semua Kebutuhan",
+    body: "Solusi perantara untuk pembeli, penjual, & mitra",
     img: "/../assets/ice.svg"
   }
 ]
-const firstRow = reviews.slice(0, reviews.length / 1)
+const firstRow = reviews.slice(0, reviews.length / 2)
 const secontRow = reviews.slice(reviews.length / 2)
 const ReviewCard = ({
   img,
@@ -151,13 +151,13 @@ const Skils = () => {
   })
 
   return (
-    <div className="relative bg-black px-16 py-10 h-[650px]" id="skils">
+    <div className="relative bg-black px-16 py-10 h-[650px]" id="layanan">
       <div className="skils mt-10 bg-black max-w-6xl text-white ">
 
           <div className="cahaya-1"></div>
           <div className="cahaya-2"></div>
 
-            <h2 className="text-6xl md:text-8xl font-bold text-center tracking-widest">Skils</h2>
+            <h2 className="text-6xl md:text-8xl font-bold text-center tracking-widest">Layanan</h2>
             <div className="relative flex w-full flex-col items-center justify-center overflow-hidden mt-30">
                   <Marquee pauseOnHover className="[--duration:20s]">
                     {firstRow.map((review) => (

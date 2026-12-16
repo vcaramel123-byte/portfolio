@@ -42,7 +42,7 @@ export default function Home() {
       </Lens>
           <About  />
           <Skils  />
-          <Projek />
+          {/* <Projek /> */}
           <Footer />
     </div>
   );

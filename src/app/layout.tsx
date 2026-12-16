@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${inter.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-         <link rel="icon" type="image/svg+xml" href="/assets/ice.svg" />
+         <link rel="icon" type="image/svg+xml" href="/assets/ti.svg" />
       </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
